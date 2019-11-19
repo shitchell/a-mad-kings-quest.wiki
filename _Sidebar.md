@@ -1,7 +1,5 @@
 **[Home](https://github.com/shitchell/a-mad-kings-quest/wiki)**
 
-**[Getting Started](https://github.com/shitchell/a-mad-kings-quest/wiki/Getting-Started)**
-
 **Gameplay**
 * [Walkthrough](https://github.com/shitchell/a-mad-kings-quest/wiki/Walkthrough)
 * [Winning](https://github.com/shitchell/a-mad-kings-quest/wiki/Winning)
