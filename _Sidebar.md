@@ -15,6 +15,7 @@
 
 ***
 
-**Team Cobra** 
-
-![](http://cdn.shitchell.com/img/ouroboros.png)
+<p align="center">
+  <b>Team Cobra</b><br />
+  <img src="http://cdn.shitchell.com/img/ouroboros.png">
+</p>
