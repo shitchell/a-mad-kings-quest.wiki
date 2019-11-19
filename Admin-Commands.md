@@ -1,3 +1,5 @@
+**Admin commands** are enabled by setting your player's name to "admin".
+
 ### Global
 
 | Command | Usage | Description |
