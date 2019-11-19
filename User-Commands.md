@@ -1,3 +1,5 @@
+**User commands* are available to all users.
+
 ### Doors
 
 | Command | Description |
