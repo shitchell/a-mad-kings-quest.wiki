@@ -1,6 +1,5 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/shitchell/a-mad-kings-quest/master/images/a-mad-king-round.png">
-  <b>A Mad King's Quest</n>
 </p>
 
 ## About
