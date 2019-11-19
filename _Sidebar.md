@@ -17,5 +17,5 @@
 
 <p align="center">
   <b>Team Cobra</b><br />
-  <img src="http://cdn.shitchell.com/img/ouroboros.png">
+  <img src="https://raw.githubusercontent.com/shitchell/a-mad-kings-quest/master/images/ouroboros.png">
 </p>
