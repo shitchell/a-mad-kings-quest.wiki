@@ -13,8 +13,8 @@
 | Command | Usage | Description |
 | ------- | ----- | ----------- |
 | `look` | `look` | Returns a description of the current room |
-| `set_health` | `set_health value` | Sets the player health to value |
-| `set_attack` | `set_attack value` | Sets the player base strength to value |
+| `set_health` | `set_health value` | Sets the player health to value (integer) |
+| `set_attack` | `set_attack value` | Sets the player base strength to value (integer) |
 | `rooms` | `rooms` | Returns a list of all room ids and room names |
 | `room` | `room roomID1 roomID2...` | Returns details about each given room |
 | `teleport` | `teleport roomID` | Move to the given room and return a description of it |
