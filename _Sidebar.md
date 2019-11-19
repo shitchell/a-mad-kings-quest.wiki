@@ -1,6 +1,3 @@
-Test
+# Team Cobra
 
-* Thing 1
-* Thing2
-
-![](http://cdn.shitchell.com/img/shitchell.png)
+![](http://cdn.shitchell.com/img/ouroboros.png)
