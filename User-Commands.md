@@ -1,4 +1,4 @@
-**User commands* are available to all users.
+**User commands** are available to all users.
 
 ### Doors
 
