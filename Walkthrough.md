@@ -27,6 +27,10 @@ If the player chooses to ignore the puzzle, the puzzle is de-activated, normal g
 **Keys**  
 Some doors are locked and require a key to be in the player's inventory in order to use them. If the door requires a key that is not in the player's inventory, the required key will be displayed to the player, and the player will have to find that key before using the door.
 
+If a door is locked, it is enough for the required key to be in the player's inventory for the user to go through the door--no additional action is necessary. If a chest is locked, the player will need to (1) have the key in their inventory and then (2) unlock the chest using the open command.
+
+`open chest_name`
+
 ### Rooms
 
 After entering each room, the user is shown a description of the room, including any items, monsters, and doors. The player may receive a description of the room at any point using the inspect command.
