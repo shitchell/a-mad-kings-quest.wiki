@@ -92,6 +92,9 @@ At any point, the player may use the quit command to exit the game immediately w
 
 The player will be able to use the help command at any point during the game to view a list of currently available commands or help with a specific command.
 
+`help`  
+`help command_name`
+
 ### Misc
 
 **Tab Completion**  
