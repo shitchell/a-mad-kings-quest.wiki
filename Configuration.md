@@ -1,5 +1,21 @@
 All configuration files are JSON files. JSON doesn't allow for comments, however, **A Mad King's Quest** configuration files can include comments by starting a line with a "#".
 
+## Basic structure
+
+The tworld.py program first loads a [configuration file](#game-configuration-file). This file can specify several optional settings, but it *must* specify a [map configuration file](map-configuration-files) to create a game.
+
+The [map configuration file](#map-configuration-files) will define a list of doors and rooms. Importantly, room definitions will include room items, monsters, and doors. Door definitions will include keys and puzzles. Items, monsters, keys, and puzzles used by doors and rooms will be defined in [entity configuration files](entity-configuration-files).
+
+[Entity configuration files](#entity-configuration-files) will define all entities used by maps. This includes keys, chests, armors, weapons, puzzles, and monsters.
+
+The purpose of this structure is so that:
+
+1. All available entities used by any game played using tworld can be added to the "entities" directory.
+2. New maps can be created by adding a new map file to the "maps" directory. Any map added to this directory will have access to all entities in the "entities" directory.
+3. New game configurations can be created by editing config.json in the project root or adding a new configuration file in the project root directory. This allows a user to quickly create different games utilizing the same map but providing slightly different win conditions (e.g.: a version of **A Mad King's Quest** that is won by defeating a particular monster and a second version of **A Mad King's Quest** that is won by completing a certain puzzle**), starting the player in different rooms, etc. Or if you wanted to create a new map with completely different layouts in different worlds, you could create a new configuration file in the "maps" directory and then create a new configuration file in the project root directory that points to that map file.
+
+Overall, this structure allows for a fairly flexible system for creating different maps and games while being able to easily reuse different entity definitions across maps.
+
 ## Game configuration file
 
 Game configuration files include a few basic settings and point to a map file
