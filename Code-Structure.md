@@ -2,7 +2,7 @@
 
 ### Creating a new Game object
 
-Upon game launch, a new Game() class is created. It is passed the path to a [configuration file](https://github.com/shitchell/a-mad-kings-quest/wiki/Configuration#game-configuration-file) to load game settings. The default configuration file is "config.json", though a custom configuration file can be passed on the command line:
+Upon game launch, a new Game() class is created. It is passed the path to a [configuration file](https://github.com/shitchell/a-mad-kings-quest/wiki/Configuration#game-configuration-file) to load game settings. The default configuration file is "config.json", although a custom configuration file can be specified on the command line:
 
 `python tworld.py`  
 `python tworld.py /path/to/config.json`
@@ -26,3 +26,11 @@ After all entity definitions are loaded into the EntityFactory, the entities are
 Once the game is started and all entities are loaded, the Game() object's registered command controller is used to process lines of input. Different command controllers can be registered throughout gameplay to alter available commands.
 
 During each loop, a line of input is parsed by the command controller. It determines the command being executed and finds the appropriate method defining that command's functionality. Commands are mapped to CommandController methods that begin with a "do_" (e.g. GameCommandController.do_inspect(), PuzzleCommandController.do_solve(), etc). Once the relevant method is found, the method is called, and an array of arguments is passed to the method. If the method returns any output, that output is passed to the View() and displayed to the user. Additionally, if the game configuration files specifies a win condition based on command output, that output is checked to see if the winning condition is satisfied and whether or not the game has been won.
+
+Once Game.is_active is false or a PlayerIsDead exception is thrown, the main game loop exits. The user will be prompted to either start a new game or exit the game. If they choose to start a new game, the start menu is presented again. If they choose to quit the game, the program immediately exits.
+
+### Loading / saving
+
+Upon game start, the player can create a new game or load a saved game. Saved games are serialized Game() objects stored in the current directory.
+
+During gameplay, the player can save the current game state or load a previously saved game state. Saving serializes the Game() object and stores it in an appropriately named file in the current directory. Loading a game finds the relevant save file in the current directory and attempts to load a serialized Game() object into a temporary variable. If this is successful, the current Game() object copies the data from the temporary variable using the Game.copy() method.
