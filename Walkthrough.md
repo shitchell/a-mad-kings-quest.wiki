@@ -100,7 +100,7 @@ The player will be able to use the help command at any point during the game to 
 ### Misc
 
 **Tab Completion**  
-The game features tab completion for commands. When pressing <tab> on an empty line, all available commands are displayed. When pressing <tab> after typing a few letters, all available commands that start with those letters are displayed
+The game features tab completion for commands. When pressing \<tab> on an empty line, all available commands are displayed. When pressing \<tab> after typing a few letters, all available commands that start with those letters are displayed
 
 `: <tab>`  
 `access   attack   drop   ...`  
