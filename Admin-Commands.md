@@ -20,6 +20,7 @@
 | `teleport` | `teleport roomID` | Move to the given room and return a description of it |
 | `debug` | `debug value` | Set the debug level to value (integer) |
 | `give` | `give itemID1 itemID2...` | Add each item to the player's inventory |
+| `items` | `items` | Return a list of all items and their locations |
 | `monsters` | `monsters` | Return a list of all monsters and their locations |
 
 ### Puzzle
