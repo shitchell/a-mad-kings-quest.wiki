@@ -25,7 +25,7 @@ Game configuration files include a few basic settings and point to a map file
 
 ### Files
 
-[config.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/config.json)
+[config.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/config.json)  
 [test.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/test.json)
 
 ## Map configuration files
@@ -65,7 +65,7 @@ Only one map configuration file is loaded during any game.
 
 ### Files
 
-[a_mad_map.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/maps/a_mad_map.json)
+[a_mad_map.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/maps/a_mad_map.json)  
 [test.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/maps/test.json)
 
 ## Entity files
@@ -126,7 +126,7 @@ Every game will load all entity files in the entities directory. That is, every 
 
 ### Files
 
-[items.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/items.json)
-[keys.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/keys.json)
-[monsters.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/monsters.json)
+[items.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/items.json)  
+[keys.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/keys.json)  
+[monsters.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/monsters.json)  
 [puzzle.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/puzzles.json)
