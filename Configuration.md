@@ -23,6 +23,11 @@ Game configuration files include a few basic settings and point to a map file
 | win.output_equals | If the game output equals this string, the game is won | string |
 | start | The room ID of the room to start in | string |
 
+### Files
+
+[config.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/config.json)
+[test.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/test.json)
+
 ## Map configuration files
 
 The map configuration file defines all doors and rooms.
@@ -57,6 +62,11 @@ Only one map configuration file is loaded during any game.
 | | `{"id": "door_id", "key": "key_id", "puzzle": "puzzle_id"}` | |
 | | Room dicts follow the format: | |
 | | `{"id": "room_id", "name": "Room Name", "description": "Room Description", "items": ["item_id1", "item_id2"], "monsters": ["monster_id1", "monster_id2"], "doors": ["door_id1", "door_id2"]}` | |
+
+### Files
+
+[a_mad_map.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/maps/a_mad_map.json)
+[test.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/maps/test.json)
 
 ## Entity files
 
@@ -113,3 +123,10 @@ Every game will load all entity files in the entities directory. That is, every 
 | | `{"id": "puzzle_id", "description": "Puzzle description"}, "solutions": ["solution1", "solution2"], "hints": ["hint1", "hint2"]}` | |
 | | Monster dicts follow the format: | |
 | | `{"id": "monster_id", "name": "Monster Name", "description": "Monster description"}, "health": int, "armor": int, "attack": int, "items": [{"id": "item_id1", "probability": float}, {"id": "item_id2", "probability": float"}]}` | |
+
+### Files
+
+[items.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/items.json)
+[keys.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/keys.json)
+[monsters.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/monsters.json)
+[puzzle.json](https://github.com/shitchell/a-mad-kings-quest/blob/master/python/entities/puzzles.json)
