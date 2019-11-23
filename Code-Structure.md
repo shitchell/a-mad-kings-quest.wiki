@@ -15,7 +15,7 @@ To help control when the game should end, the Game() object defines an is_active
 
 Upon game start, the specified configuration file defines a map name. This map is loaded from the "/project_root/python/maps/" directory. It should define all door and room entities. Each room entity will define a list of items and monsters defined in entity configuration files located in the "/project_root/python/entities/" directory.
 
-Upon game start and before the game map is built, all entity definitions found in both the "/project_root/python/maps/" and "/project_root/python/entities/" directories are loaded into an EntityFactory class. This class stores all entity definitions and creates entities upon demand using a create_entity() method. The create_entity() method will return an Entity() class--Armor(), Weapon(), Food(), Puzzle(), Chest(), Monster(), Key(), or Door()--as appropriate. Some items (notably chests) can contain other items. For this purpose, a recursive _create_entities() method is used by create_entity() to build all items within items.
+Upon game start and before the game map is built, all entity definitions found in both the "/project_root/python/maps/" and "/project_root/python/entities/" directories are loaded into an EntityFactory class. This class stores all entity definitions and creates entities upon demand using a create_entity() method. The create_entity() method will return an Entity() class--Armor(), Weapon(), Food(), Puzzle(), Chest(), Monster(), Key(), or Door()--as appropriate. Some items (notably chests) can contain other items. For this purpose, a recursive _create_entities() method is used by create_entity() to build all items within items (within items (within items (within...))).
 
 ### Map
 
