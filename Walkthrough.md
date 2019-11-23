@@ -63,6 +63,8 @@ Keys can be picked up and help the user go through certain locked doors or unloc
 
 `open chest_name`
 
+Once a chest is unlocked, it remains unlocked for the duration of the game. However, in order for a player to go through a locked door, they will always need to have the key in their inventory. It is impossible to permanently unlock a door.
+
 ### Monsters
 
 Upon entering a room, there is a chance that a monster will appear. If a monster appears in the room, a player must defeat it in order to go through one of the room's doors. Players will attack the monster using the attack command. After attacking the monster, if the monster is killed, it will potentially drop items into the room for the player to pickup. If the monster is not killed, it will attack the player. If the player is killed, the game ends, and the user is presented with the option of restarting the game.
