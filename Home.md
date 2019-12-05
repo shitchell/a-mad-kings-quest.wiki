@@ -34,4 +34,4 @@ Windows: `cd "C:\path\to\a-mad-kings-quest\python"`
 *or*  
 Mac/Linux: `cd "/path/to/a-mad-kings-quest/python"`
 3. Launch the game  
-`python tworld.py`
+`python3 tworld.py`
