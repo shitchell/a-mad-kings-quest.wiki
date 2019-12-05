@@ -38,7 +38,7 @@
 | ------- | ----------- |
 | `help \| help command` | Retrieve a list of currently available commands or help with a specific command |
 | `save` | Save the current state of the game |
-| `go back to last save` | Load the last save point for the current game |
+| `load save_name` | Load the given saved game |
 | `restart` | Start the current game over from the beginning |
 | `quit` | Exit back to the start menu without saving |
 
