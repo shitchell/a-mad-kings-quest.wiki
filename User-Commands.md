@@ -36,7 +36,7 @@
 
 | Command | Description |
 | ------- | ----------- |
-| `help | help command` | Retrieve a list of currently available commands or help with a specific command |
+| `help \| help command` | Retrieve a list of currently available commands or help with a specific command |
 | `save` | Save the current state of the game |
 | `go back to last save` | Load the last save point for the current game |
 | `restart` | Start the current game over from the beginning |
