@@ -13,12 +13,13 @@ Inside, the player will find themselves needing to fend off attacking foes while
 ### Install Python 3
 
 1. Visit [python.org](https://www.python.org/downloads/) and download the latest Python 3 release for your platform.
-2. [Follow the instructions](https://wiki.python.org/moin/BeginnersGuide/Download) to install python
+2. [Follow the instructions](https://wiki.python.org/moin/BeginnersGuide/Download) to install python.  
+3. *[optionally] Install [pyreadline](https://pypi.org/project/pyreadline/) (Windows) or [readline](https://pypi.org/project/readline/) (Mac / \*nix) for command history, tab completion, and better input editing.*
 
 ### Download the game
 
 * Clone the repository  
-`git clone https://github.com/shitchell/a-mad-kings-quest.git`  
+`git clone https://github.com/shitchell/a-mad-kings-quest.git`
 
 *or*  
 
@@ -28,9 +29,9 @@ Inside, the player will find themselves needing to fend off attacking foes while
 ### Running the game
 
 1. Open a command prompt or terminal emulator.
-2. Navigate to the "python" folder in the project  
-Windows: `cd "C:\Users\Your Name\Downloads\a-mad-kings-quest\python"`  
+2. Navigate to the "python" folder in the project root:  
+Windows: `cd "C:\path\to\a-mad-kings-quest\python"`  
 *or*  
-Mac/Linux: `cd "~/Downloads/a-mad-kings-quest/python"`
+Mac/Linux: `cd "/path/to/a-mad-kings-quest/python"`
 3. Launch the game  
 `python tworld.py`
